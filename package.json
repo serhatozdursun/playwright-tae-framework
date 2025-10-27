@@ -1,0 +1,31 @@
+{
+  "name": "playwright-tae-framework",
+  "version": "1.0.0",
+  "description": "An example project to study playwrith",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/serhatozdursun/playwright-tae-framework.git"
+  },
+  "keywords": [
+    "playwrith"
+  ],
+  "author": "Mehmet Serhat Ozdursun",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/serhatozdursun/playwright-tae-framework/issues"
+  },
+  "homepage": "https://github.com/serhatozdursun/playwright-tae-framework#readme",
+  "devDependencies": {
+    "@types/node": "^24.9.1",
+    "eslint": "^9.38.0",
+    "log4js": "^6.9.1",
+    "playwright": "^1.56.1",
+    "prettier": "^3.6.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
